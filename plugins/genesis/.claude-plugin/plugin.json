@@ -1,0 +1,23 @@
+{
+  "name": "genesis",
+  "displayName": "Genesis",
+  "version": "0.1.0",
+  "description": "Genesis AI data agents in Claude Code: ask your agents, run SQL, find tables and trace lineage on Snowflake, Databricks and more.",
+  "author": {
+    "name": "Genesis Computing",
+    "url": "https://genesiscomputing.com"
+  },
+  "homepage": "https://genesiscomputing.com",
+  "repository": "https://github.com/genesis-computing-ai/genesis-mcp",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://genesiscomputing.com/privacy",
+  "keywords": [
+    "genesis",
+    "data-agents",
+    "snowflake",
+    "databricks",
+    "sql",
+    "lineage",
+    "mcp"
+  ]
+}

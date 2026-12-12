@@ -3,7 +3,7 @@
 [Genesis](https://genesiscomputing.com) by Genesis Computing runs enterprise-ready AI data agents that work on your own data.
 They run SQL across Snowflake, Databricks, Postgres and more, and build data pipelines, dashboards, apps, migrations and scheduled Missions.
 
-This repository describes the hosted Genesis MCP server and how to add it to your AI client. It holds no code.
+This repository describes the hosted Genesis MCP server and how to add it to your AI client. It is also a Claude Code plugin marketplace with one plugin, `genesis`. It holds no code.
 
 ```
 https://mcp.genesiscomputing.io/mcp
@@ -13,11 +13,37 @@ https://mcp.genesiscomputing.io/mcp
 - No API key, header or token to copy. You sign in with your Genesis account.
 - No Genesis yet? The same server sets up a free Genesis in the cloud for you on first use.
 
+## Claude Code plugin
+
+In Claude Code, the quickest way in is the `genesis` plugin. It adds the Genesis MCP server and a `genesis` skill that tells Claude which Genesis tool fits a request and how to sign you in, including on machines with no browser.
+
+In a Claude Code session:
+
+```text
+/plugin marketplace add genesis-computing-ai/genesis-mcp
+/plugin install genesis@genesis
+```
+
+Or from your shell:
+
+```bash
+claude plugin marketplace add genesis-computing-ai/genesis-mcp
+claude plugin install genesis@genesis
+```
+
+If you installed from your shell while a session was running, type `/reload-plugins` in that session (or start a new one). Then ask Claude to list your Genesis agents, or type `/mcp`, choose `plugin:genesis:genesis` and sign in. On a machine with no browser, ask Claude to sign you in to Genesis and open the link it gives you on any device.
+
+Use the plugin or the `claude mcp add` entry below, not both. If you already have a `genesis` server added by hand at the same URL, Claude Code keeps that one and hides the plugin's copy; remove it with `claude mcp remove genesis -s user` to use the plugin's.
+
+To update the plugin later: `claude plugin update genesis@genesis`. To remove it: `claude plugin uninstall genesis@genesis`.
+
 ## Add it to your client
 
 Add it once, at user level, as `genesis`.
 
 ### Claude Code
+
+Use the [plugin](#claude-code-plugin) above, or add the server alone:
 
 ```bash
 claude mcp add --transport http --scope user genesis https://mcp.genesiscomputing.io/mcp

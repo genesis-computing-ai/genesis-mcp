@@ -3,7 +3,7 @@
 [Genesis](https://genesiscomputing.com) by Genesis Computing runs enterprise-ready AI data agents that work on your own data.
 They run SQL across Snowflake, Databricks, Postgres and more, and build data pipelines, dashboards, apps, migrations and scheduled Missions.
 
-This repository describes the hosted Genesis MCP server and how to add it to your AI client. It is also a Claude Code plugin marketplace with one plugin, `genesis`. It holds no code.
+This repository describes the hosted Genesis MCP server and how to add it to your AI client. It holds no code. The Claude Code plugin lives in [genesis-computing-ai/genesis-plugin](https://github.com/genesis-computing-ai/genesis-plugin).
 
 ```
 https://mcp.genesiscomputing.io/mcp
@@ -15,19 +15,19 @@ https://mcp.genesiscomputing.io/mcp
 
 ## Claude Code plugin
 
-In Claude Code, the quickest way in is the `genesis` plugin. It adds the Genesis MCP server and a `genesis` skill that tells Claude which Genesis tool fits a request and how to sign you in, including on machines with no browser.
+In Claude Code, the quickest way in is the `genesis` plugin from the [genesis-plugin](https://github.com/genesis-computing-ai/genesis-plugin) marketplace. It adds the Genesis MCP server and a `genesis` skill that tells Claude which Genesis tool fits a request and how to sign you in, including on machines with no browser.
 
 In a Claude Code session:
 
 ```text
-/plugin marketplace add genesis-computing-ai/genesis-mcp
+/plugin marketplace add genesis-computing-ai/genesis-plugin
 /plugin install genesis@genesis
 ```
 
 Or from your shell:
 
 ```bash
-claude plugin marketplace add genesis-computing-ai/genesis-mcp
+claude plugin marketplace add genesis-computing-ai/genesis-plugin
 claude plugin install genesis@genesis
 ```
 

@@ -11,7 +11,7 @@ https://mcp.genesiscomputing.io/mcp
 
 - One server, named `genesis`, over streamable HTTP with OAuth sign-in.
 - No API key, header or token to copy. You sign in with your Genesis account.
-- No Genesis yet? The same server sets up a free Genesis in the cloud for you on first use.
+- Sign in once. If you don't have a Genesis yet, one is set up for you in about a minute.
 
 ## Claude Code plugin
 
@@ -119,14 +119,17 @@ Never paste a password, token or API key into the chat. Genesis never asks for o
 
 ## No Genesis yet
 
-Ask your agent to set up Genesis. It calls `get_started`, explains the four ways to run Genesis and lets you choose:
+Sign in once. If you don't have a Genesis yet, one is set up for you in about a minute: a free Genesis in the cloud, started on your first Genesis request, with nothing to answer and no code to type. Your agent tells you it is being set up and tries again. There is nothing more to connect: the same `genesis` server runs your tools.
 
-- **Genesis cloud** (fastest, free): you give your email, Genesis emails you a 6-digit code, and you read the code to your agent. Your Genesis is then set up, usually in seconds and up to about 3 minutes. There is nothing more to connect: the same `genesis` server runs your tools.
+Other ways to run Genesis, if you ask your agent for them (it calls `get_started`):
+
 - **Genesis Desktop** on your own computer.
 - **Snowflake Marketplace**, as a Snowflake Native App in your own account.
 - **Databricks Marketplace**, as a Databricks App in your own workspace.
 
-Nothing is created or installed without your OK in the conversation. For Desktop, Snowflake and Databricks, the steps run with your own access, and Genesis never receives your cloud credentials.
+Nothing is installed on your computer or in your cloud account without your OK in the conversation. For Desktop, Snowflake and Databricks, the steps run with your own access, and Genesis never receives your cloud credentials.
+
+If you can't sign in from your client, your agent can set up Genesis cloud with an emailed sign-up code instead (`start_signup`, `verify_signup`).
 
 ## Tools
 
@@ -148,9 +151,9 @@ Sign-in and setup tools:
 | Tool | What it does |
 | --- | --- |
 | `sign_in`, `sign_in_status`, `sign_out` | Sign in with a link from a machine with no browser, wait for it to finish, and sign out. |
-| `get_started` | What Genesis is and the four ways to run it. |
-| `start_signup`, `verify_signup` | Email you a sign-up code and check it. |
-| `create_tryme`, `tryme_status` | Set up (or wake) your free Genesis in the cloud and follow its status. |
+| `get_started` | What Genesis is and the other ways to run it (Desktop, Snowflake, Databricks). |
+| `start_signup`, `verify_signup` | Email you a sign-up code and check it, only if you can't sign in from your client. |
+| `create_tryme`, `tryme_status` | Start (or wake) your free Genesis in the cloud and follow its status. This also happens on its own on first use. |
 | `desktop_install`, `connect_desktop_to_tryme` | Install Genesis Desktop and link it to your Genesis in the cloud. |
 | `snowflake_install_plan`, `databricks_install_plan` | Step-by-step install plans for the Snowflake and Databricks Marketplace apps. |
 

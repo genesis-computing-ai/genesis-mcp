@@ -1,7 +1,7 @@
 {
   "name": "genesis",
   "displayName": "Genesis",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Genesis AI data agents in Claude Code: ask your agents, run SQL, find tables and trace lineage on Snowflake, Databricks and more.",
   "author": {
     "name": "Genesis Computing",

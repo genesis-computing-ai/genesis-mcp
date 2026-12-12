@@ -25,7 +25,7 @@ claude plugin install genesis@genesis
 
 With a browser, type `/mcp`, choose `plugin:genesis:genesis` and sign in with your Genesis account. With no browser (SSH session, container, CI), ask Claude to sign you in to Genesis: it calls the `sign_in` tool and gives you one short link to open on any device.
 
-No Genesis yet? Ask Claude to set up Genesis. The same server sets up a free Genesis in the cloud, or walks you through Genesis Desktop, Snowflake Marketplace or Databricks Marketplace. Nothing is created without your OK.
+Sign in once. If you don't have a Genesis yet, one is set up for you in about a minute (a free Genesis in the cloud), with no code to type. To run Genesis another way, ask Claude about Genesis Desktop, Snowflake Marketplace or Databricks Marketplace; nothing is installed on your computer or in your cloud account without your OK.
 
 ## What it sends where
 
